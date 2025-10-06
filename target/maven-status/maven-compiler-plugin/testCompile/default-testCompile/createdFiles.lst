@@ -1,0 +1,8 @@
+utils\ExcelUtils.class
+steps\LoginSteps.class
+steps\AddToCartSteps.class
+utils\VideoRecorder.class
+steps\Hooks.class
+runner\TestRunner.class
+utils\DriverManager.class
+utils\SpecializedScreenRecorder.class
